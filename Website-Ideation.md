@@ -5,3 +5,6 @@ An interactive website covering the 5 Big Ideas of CollegeBoard's AP Computer Sc
 
 
 ## Wireframe
+
+## Technical Key Ideas
+1. 
