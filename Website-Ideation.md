@@ -1,5 +1,5 @@
 ## Website Purpose
-An interactive website covering the 5 Big Ideas from CollegeBoard's AP Computer Science Principles. 
+An interactive website covering the 5 Big Ideas of CollegeBoard's AP Computer Science Principles. 
 
 ## Brainwrite
 
