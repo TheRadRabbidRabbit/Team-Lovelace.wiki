@@ -1,4 +1,4 @@
-### Policies 
+# Policies 
 - Every commit should be tied to a Scrum board issue
 - Everyone adds their own commits to their tickets
 - Everyone should have at least one assigned task each week
