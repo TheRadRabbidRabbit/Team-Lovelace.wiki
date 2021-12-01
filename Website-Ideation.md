@@ -23,14 +23,17 @@ Helps AP Computer Science Principles students, educational CS website.
 
 ## Technical Key Ideas
 1. RGB Lab
-2. Home page gallery (sliding images)
+2. Home page gallery
+* sliding images
 3. Binary Lab
 * can have different pages for unsigned, signed, number system converter
 4. Incorporation of database
 5. Webscrape AP CSP stats/scores
 6. Flashcard activity
 7. Incorporation of API
-8. Form (like greetings), user inputs information, put into story (Madlib)
-9. Networking activity (drag object to correct spot to make a network)
+8. Form (like greetings) user inputs information, put into story (Madlib)
+9. Networking activity
+* drag object to correct spot to make a network
 10. Logic Gates Lab
-11. Fade in animations (ie. gradually fade in the different parts of programming development process)
+11. Fade in animations
+* ie. gradually fade in the different parts of programming development process
