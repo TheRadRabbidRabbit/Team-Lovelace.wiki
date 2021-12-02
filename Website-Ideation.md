@@ -17,7 +17,7 @@ Why - Why would this website be wanted/needed?  How is it helpful?
 Helps AP Computer Science Principles students, educational CS website.
 
 ## Brainwrite
-
+[Team brainwrite](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/static/assets/Screenshot%202021-12-02%20at%2012-07-12%20Brainwrite.png)
 
 ## Wireframe
 
