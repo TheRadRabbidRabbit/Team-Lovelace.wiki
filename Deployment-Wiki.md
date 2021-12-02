@@ -1,4 +1,5 @@
 Deployment Plan: 
+
 Create Public Domain through use of Github or Freenom
 
 Link AWS account to SSH and create an instance through EC2
