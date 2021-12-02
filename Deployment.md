@@ -8,9 +8,9 @@ Download Linux terminal (putty) and configure it to SSH to run through AWS
 
 Make sure files are updated and install other files
 
-Build Gunicorn configuration file, test and run. 
+Build Gunicorn configuration file, test and run
 
-Build Nginx configuration file, test and run. 
+Build Nginx configuration file, test and run
 
 Verify virtual environment and package dependency
 
