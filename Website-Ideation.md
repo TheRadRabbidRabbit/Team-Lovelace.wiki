@@ -47,7 +47,7 @@ Helps AP Computer Science Principles students, educational CS website.
 * Font: Roboto
 
 * Big Idea 1 color: #C2DCFF (for all pages relating to Big Idea 1)
-* Big Idea 2 color: #CEDEDF
+* Big Idea 2 color: #FFD3D3
 * Big Idea 3 color: #DCD0F4
 * Big Idea 4 color: #E0F8F0
 * Big Idea 5 color: #F6D0E7
