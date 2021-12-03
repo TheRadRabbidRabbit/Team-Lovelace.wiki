@@ -19,6 +19,7 @@ Helps AP Computer Science Principles students, educational CS website.
 ## Brainwrite
 
 ![Brainwrite](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/static/assets/Screenshot%202021-12-02%20at%2012-07-12%20Brainwrite.png)
+[Link to Google Doc Version](https://docs.google.com/document/d/1vX_fZ0zNkb-4ensDGPQkvEquYwjBIK4B4pezrQFs6E0/edit?usp=sharing)
 
 ## Wireframe
 
