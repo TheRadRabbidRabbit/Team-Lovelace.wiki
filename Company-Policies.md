@@ -5,5 +5,5 @@
 - Everyone should have at least one assigned task each week
 - Everyone adds their ideas to the wiki/README
     - Wiki Theme or Wiki Ideas for Technicals
-- Pull before you push any code
+- ALWAYS **PULL BEFORE YOU PUSH**
 - Pull frequently (at least once a day)
