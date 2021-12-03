@@ -38,3 +38,5 @@ Helps AP Computer Science Principles students, educational CS website.
 10. Logic Gates Lab
 11. Fade in animations
 * ie. gradually fade in the different parts of programming development process
+
+## Theme
