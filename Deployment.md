@@ -1,4 +1,4 @@
-## Deployment Plan
+## Steps to Deploy Website
 
 1. Create Public Domain through use of Github or Freenom
 
@@ -17,3 +17,11 @@
 8. Validate Nginx and Gunicorn files, run service permanently
 
 9. Port forward web application to internal host and run permanently
+
+## Hardware
+
+* Using Amazon Web Services (AWS)
+
+## Frequency
+
+* At the very least, update website before every review/grading day
