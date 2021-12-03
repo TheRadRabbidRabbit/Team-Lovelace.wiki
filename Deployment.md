@@ -24,4 +24,7 @@
 
 ## Frequency
 
-* At the very least, update website before every review/grading day
+* Update website every week (at least) for review day
+
+## Backup
+In case deployment manager is busy or unavailable:
