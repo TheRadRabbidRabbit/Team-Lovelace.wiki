@@ -22,7 +22,7 @@ Helps AP Computer Science Principles students, educational CS website.
 
 ## Wireframe
 
-## Technical Key Ideas
+## Ideas for Technicals
 1. RGB Lab
 2. Home page gallery
 * sliding images
