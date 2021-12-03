@@ -1,19 +1,19 @@
 ## Deployment Plan
 
--[]Create Public Domain through use of Github or Freenom
+1. Create Public Domain through use of Github or Freenom
 
--[]Link AWS account to SSH and create an instance through EC2
+2. Link AWS account to SSH and create an instance through EC2
 
--[]Download Linux terminal (putty) and configure it to SSH to run through AWS
+3. Download Linux terminal (putty) and configure it to SSH to run through AWS
 
--[]Make sure files are updated and install other files
+4. Make sure files are updated and install other files
 
--[]Build Gunicorn configuration file, test and run
+5. Build Gunicorn configuration file, test and run
 
--[]Build Nginx configuration file, test and run
+6. Build Nginx configuration file, test and run
 
--[]Verify virtual environment and package dependency
+7. Verify virtual environment and package dependency
 
--[]Validate Nginx an Gunicorn files, run service permanently
+8. Validate Nginx and Gunicorn files, run service permanently
 
--[]Port forward web application to internal host and run permanently
+1. -[]Port forward web application to internal host and run permanently
