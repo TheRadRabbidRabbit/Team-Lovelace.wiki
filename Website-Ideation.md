@@ -40,3 +40,7 @@ Helps AP Computer Science Principles students, educational CS website.
 * ie. gradually fade in the different parts of programming development process
 
 ## Theme
+Home page color: #CBF5F6
+Button colors: #8C52FF
+Button text color: #FFFFFF
+Font: Roboto
