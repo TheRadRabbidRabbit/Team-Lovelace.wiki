@@ -8,3 +8,5 @@
     - Wiki Theme or Wiki Ideas for Technicals
 - ALWAYS **PULL BEFORE YOU PUSH**
 - Pull frequently (at least once a day)
+
+* Note: [Contributing guidelines](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/contributing.md) also apply. 
