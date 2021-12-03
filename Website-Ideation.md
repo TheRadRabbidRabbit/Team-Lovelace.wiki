@@ -22,6 +22,15 @@ Helps AP Computer Science Principles students, educational CS website.
 [Link to Google Doc Version](https://docs.google.com/document/d/1vX_fZ0zNkb-4ensDGPQkvEquYwjBIK4B4pezrQFs6E0/edit?usp=sharing)
 
 ## Wireframe
+![Wireframe Slide 1](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/static/assets/ideation/wireframe1.png)
+![Wireframe Slide 2](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/static/assets/ideation/wireframe2.png)
+![Wireframe Slide 3](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/static/assets/ideation/wireframe3.png)
+![Wireframe Slide 4](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/static/assets/ideation/wireframe4.png)
+![Wireframe Slide 5](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/static/assets/ideation/wireframe5.png)
+![Wireframe Slide 6](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/static/assets/ideation/wireframe6.png)
+![Wireframe Slide 7](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/static/assets/ideation/wireframe7.png)
+![Wireframe Slide 8](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/static/assets/ideation/wireframe8.png)
+[Link to Canva Version](https://www.canva.com/design/DAExcVYO-DY/xemhNyJrtA2FssG1TIrXNQ/view?utm_content=DAExcVYO-DY&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink#1)
 
 ## Ideas for Technicals
 1. RGB Lab
