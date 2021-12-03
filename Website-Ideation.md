@@ -50,3 +50,4 @@ Helps AP Computer Science Principles students, educational CS website.
 * Big Idea 3 color: #DCD0F4
 * Big Idea 4 color: #E0F8F0
 * Big Idea 5 color: #F6D0E7
+* Support page color: #FAF0C6
