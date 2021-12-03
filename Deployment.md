@@ -16,4 +16,4 @@
 
 8. Validate Nginx and Gunicorn files, run service permanently
 
-1. -[]Port forward web application to internal host and run permanently
+9. Port forward web application to internal host and run permanently
