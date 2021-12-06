@@ -32,6 +32,9 @@ Helps AP Computer Science Principles students, educational CS website.
 ![Wireframe Slide 8](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/static/assets/ideation/wireframe8.png)
 [Link to Canva Version](https://www.canva.com/design/DAExcVYO-DY/xemhNyJrtA2FssG1TIrXNQ/view?utm_content=DAExcVYO-DY&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink#1)
 
+## Website Additions
+1. Plan reviewing Create Task
+
 ## Ideas for Technicals
 1. RGB Lab
 2. Home page gallery
