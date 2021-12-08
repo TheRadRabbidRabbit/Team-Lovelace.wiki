@@ -1,11 +1,11 @@
 ## Purpose
-An interactive website covering the 5 Big Ideas of CollegeBoard's AP Computer Science Principles. 
+An interactive website covering the 5 Big Ideas of College Board's AP Computer Science Principles course. 
 
 Who - Who is this website designed for?
-Students taking AP Computer Science Principles or those considering taking the course.
+Students taking AP Computer Science Principles or those considering taking it.
 
 What - What is this website? What does it do?
-An interactive website covering the 5 Big Ideas of CollegeBoard's AP Computer Science Principles. Teaches students CollegeBoard concepts and applies them with various activities.
+An interactive website covering the 5 Big Ideas of College Board's AP Computer Science Principles. Teaches students College Board concepts and applies them with various activities.
 
 When - In what situations could your website be used?
 Used when studying for the AP Computer Science Principles exam, exploring computer science concepts.
