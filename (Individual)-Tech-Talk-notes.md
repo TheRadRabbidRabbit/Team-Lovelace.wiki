@@ -38,3 +38,10 @@
 #### Rebecca
 #### Gabriel
 #### Justin
+
+### Quiz corrections
+#### Allie
+#### Tianbin
+#### Rebecca
+#### Gabriel
+#### Justin
