@@ -14,7 +14,7 @@
 #### Gabriel
 #### Justin
 
-### Topic 3.12 (Developing Procedures)
+### Topic 3.13 (Developing Procedures)
 #### Allie
 #### Tianbin
 #### Rebecca
