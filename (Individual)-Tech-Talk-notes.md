@@ -2,6 +2,14 @@
 
 ### Topic 3.11 (Binary Search)
 #### Allie
+* Binary search: faster way to search for smth in data structure than going down the list
+* List must be sorted (numerically or alphabetically)
+* Start w/value in middle of list
+* If not search value, cut list into 2 halves
+* Choose half that contains search term, repeat until selected value is search term
+* For CB: if there are an even number of terms, choose the larger number and round up
+* Binary tree
+
 #### Tianbin
 #### Rebecca
 #### Gabriel
@@ -9,6 +17,11 @@
 
 ### Topic 3.12 (Calling Procedures)
 #### Allie
+* Calling procedure = calling function
+* Can be called anywhere in program
+* Parameters are usually variables (inputs)
+* def allie(): render_template(“allie.html”)
+
 #### Tianbin
 #### Rebecca
 #### Gabriel
@@ -16,6 +29,11 @@
 
 ### Topic 3.13 (Developing Procedures)
 #### Allie
+1. Define
+2. Implement (write code)
+3. Call function
+4. Success
+
 #### Tianbin
 #### Rebecca
 #### Gabriel
