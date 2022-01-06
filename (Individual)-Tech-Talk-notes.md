@@ -48,6 +48,7 @@
 
 ### Quiz corrections
 #### Allie
+![Test corrections](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/f192e51329fdab9d2f1aa4c9bd3e4a73fb57a1ae/static/assets/Web%20capture_6-1-2022_112944_docs.google.com.jpeg)
 #### Tianbin
 #### Rebecca
 #### Gabriel
