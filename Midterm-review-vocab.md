@@ -7,7 +7,7 @@
 * Data Abstraction: summarizing or simplifying data so that it is easier for humans to understand
 * Lossless: compression that can be undone to produce an exact copy of the original. Generally not storage or processor-efficient
 * Lossy Compression: compression that loses some data but saves space, visual data is functionally the same
-* Metadata: data about data (time downloaded, time created, creator, etc.) Can be viewed by right-clicking on a file and selecting 'Properties'
+* [Metadata](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/3aeaa8f40149f3e8fba9a31b7aae1ccee58c16ee/templates/about_us/allie.html#L67): data about data (time downloaded, alt text, creator, etc.) Can be viewed by right-clicking on a file and selecting 'Properties'
 * Computer Network: a computer system where devices are connected by protocols
 * Parallel/Distributed computing: dividing large tasks into smaller ones that can be done at the same time. Distributed computing involves several devices.
 
