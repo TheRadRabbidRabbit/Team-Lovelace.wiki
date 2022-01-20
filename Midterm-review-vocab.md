@@ -3,15 +3,13 @@
 * Bit: one digit in binary, a 1 or 0
 * Nibble: 4 bits
 * Byte: a group of 8 bits
-
 * Data: any information that a computer processes or stores
 * Data Abstraction: summarizing or simplifying data so that it is easier for humans to understand
-
-Lossless/Lossy Compression
-
-Metadata
-
-Computer Network, Parallel/Distributed computing
+* Lossless: compression that can be undone to produce an exact copy of the original. Generally not storage or processor-efficient
+* Lossy Compression: compression that loses some data but saves space, visual data is functionally the same
+* Metadata: data about data (time downloaded, time created, creator, etc.) Can be viewed by right-clicking on a file and selecting 'Properties'
+* Computer Network: a computer system where devices are connected by protocols
+* Parallel/Distributed computing: dividing large tasks into smaller ones that can be done at the same time. Distributed computing involves several devices.
 
 Protocol, TCP/IP, HTTP, GET, POST
 
