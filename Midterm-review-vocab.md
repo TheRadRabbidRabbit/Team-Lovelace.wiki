@@ -11,8 +11,6 @@
 * Computer Network: a computer system where devices are connected by protocols
 * Parallel/Distributed computing: dividing large tasks into smaller ones that can be done at the same time. Distributed computing involves several devices.
 
-***
-
 * Protocol: 
 * TCP/IP: 
 * HTTP: An application protocol for distributed, collaborative, hypermedia information systems. (HTTP stands for Hypertext Transfer Protocol)
@@ -32,13 +30,13 @@
 * Blueprints: 
 * MVC: 
 * Code Sequence: 
-* Procedures/Functions: 
+* Procedures/Functions: A procedure is code that is called to perform tasks, while a function is code that is used to perform tasks that return one or more values.
 * Procedural Abstraction: 
 * OOP: 
 * Class: 
 * Attribute: 
 * Method: 
 * Object: 
-* CRUD: 
+* CRUD: Create, read, update and delete
 * Sort: 
 * Search-Linear/Binary: 
