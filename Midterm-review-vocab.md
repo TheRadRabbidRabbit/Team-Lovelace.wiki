@@ -11,8 +11,7 @@
 * Computer Network: a computer system where devices are connected by protocols
 * Parallel/Distributed computing: dividing large tasks into smaller ones that can be done at the same time. Distributed computing involves several devices.
 
-
-
+***
 
 * Protocol: 
 * TCP/IP: 
