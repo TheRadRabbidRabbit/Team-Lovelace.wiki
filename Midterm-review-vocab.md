@@ -11,14 +11,32 @@
 * Computer Network: a computer system where devices are connected by protocols
 * Parallel/Distributed computing: dividing large tasks into smaller ones that can be done at the same time. Distributed computing involves several devices.
 
-Protocol, TCP/IP, HTTP, GET, POST
+* Protocol: 
+* TCP/IP: 
+* HTTP: 
+* GET: 
+* POST: 
 
-Library, Dependencies, Import
+* Library: 
+* Dependencies: 
+* Import: 
 
-Web API, REST, FETCH, Async, Request, Response
-Blueprints
-MVC
-Code Sequence, Procedures/Functions, Procedural Abstraction
-OOP, Class, Attribute, Method, Object
-CRUD
-Sort, Search-Linear/Binary
+* Web API: 
+* REST: 
+* FETCH: 
+* Async: 
+* Request: 
+* Response: 
+* Blueprints: 
+* MVC: 
+* Code Sequence: 
+* Procedures/Functions: 
+* Procedural Abstraction: 
+* OOP: 
+* Class: 
+* Attribute: 
+* Method: 
+* Object: 
+* CRUD: 
+* Sort: 
+* Search-Linear/Binary: 
