@@ -13,7 +13,7 @@
 
 * Protocol: 
 * TCP/IP: 
-* HTTP: 
+* HTTP: An application protocol for distributed, collaborative, hypermedia information systems. (HTTP stands for Hypertext Transfer Protocol)
 * GET: 
 * POST: 
 
@@ -21,7 +21,7 @@
 * Dependencies: 
 * Import: 
 
-* Web API: 
+* Web API: An application programming interface for either a web server or a web browser.
 * REST: 
 * FETCH: 
 * Async: 
