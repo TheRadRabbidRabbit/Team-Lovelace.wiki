@@ -13,32 +13,38 @@
 
 ***
 
-* Protocol: 
-* TCP/IP: 
-* HTTP: An application protocol for distributed, collaborative, hypermedia information systems. (HTTP stands for Hypertext Transfer Protocol)
-* GET: 
-* POST: 
+* Protocol, TCP/IP, HTTP, GET, POST
+1. Protocol
+1. TCP/IP: Every device which connects to the network has an IP.
+1. HTTP:  An application protocol for distributed, collaborative, hypermedia information systems. (HTTP stands for Hypertext Transfer Protocol)
+1. GET: Run the program.
+1. POST: 
 
-* Library: 
-* Dependencies: 
-* Import: 
+* Library, Dependencies, Import
+1. Library: a collection of functions that you can use in your own program, for example, if you want to use random numbers in your list. You can just type _ran(list)_ which saved much time. 
+2. Dependencies: A program depends on another program, for example, if we use flash to build a game, then the game cannot leave the flash environment(like google had banned flash which cause the flash game cannot run on google, or If your computer doesn't have flash, then you can't run the flash game). Or If my website's function is based on an API of another website, and the website was banned, the API will not work which causes my website doesn't work too. That is dependencies.
+3. Import: allows users to transfer data from one to another object. For example, in the Blender, we can see a button name import, and it allows users to transfer the 3D model from one program to another. And we can also see the word "Import" in many places like some websites or software.
 
-* Web API: An application programming interface for either a web server or a web browser.
-* REST: 
-* FETCH: 
-* Async: 
-* Request: 
-* Response: 
-* Blueprints: 
-* MVC: 
-* Code Sequence: 
-* Procedures/Functions: A procedure is code that is called to perform tasks, while a function is code that is used to perform tasks that return one or more values.
-* Procedural Abstraction: Where you write code which is generalized by variable parameters
-* OOP: A programming paradigm that relies on the concept of classes and objects. (OOP stands for Object Oriented Programming)
-* Class: 
-* Attribute: 
-* Method: 
-* Object: 
-* CRUD: Create, read, update and delete
-* Sort: 
-* Search-Linear/Binary: 
+* [Web API](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/templates/about_us/tianbin.html#:~:text=%3Cscript%3E-,var%20joke%20%3D%20%5B,%7D,-%7D), REST, FETCH, Async, Request, Response
+1. Web API: full name-Application program interface, an interface that helps programmers to interact with their products.
+
+* Blueprints
+1. Blueprints: this allows programmers to separate some of the functions from main.py to a new python file which made the code cleaner and easier to edit. 
+
+* MVC
+1. MVC: full name-"model, view, control". Something describes the relationships between viewer/user and web controller. 
+
+* Code Sequence, Procedures/Functions, Procedural Abstraction
+1. Procedures is a named group of programming instructions or codes, that may have parameters and return values. It is used to solve problems.
+2. Procedural Abstraction is one common type of abstraction that provides a name for the process. For example, if a process is used to calculate the average grade and contains programming instructions. The procedural abstraction is to give this process a name like AverageGrade, And we can use this process to solve a large problem by inputting the name, not typing the programming instructions again, which helps manage complexity.
+
+* OOP, Class, Attribute, Method, Object
+
+
+* [CRUD](https://github.com/TheRadRabbidRabbit/Team-Lovelace#:~:text=Commit%20time-,crud,-Update%20search%20formatting)
+1. CRUD: full name-"Create, Read, Update, Delete". For example, I **create **a list with numbers, and **read **the numbers of the list, and I can **update**(add) a new number into the list, and also I can * delete the number of the list.
+
+* Sort, Search-Linear/Binary
+1. Sort: If we have a list of random numbers, the sort is used to order the number from lowest to highest. (The sort can be used in binary search).
+2. Linear search: If we have a list of numbers 1 to 100, and we need to search the number 49, the linear search allows us to search from the beginning of the list to the end which means we need to search for 49 times to search the number.
+3. Binary search: If we have a list of numbers 1 to 100, and we need to search the number 49, the binary search allows us to search from the middle of the list which is 50. And because 49 is less than 50, so we delete the number 50 to 100 and search again from the middle of the rest of the list which is 25. And then search again to get 37, and then search again to get 43, and then 46 and then 48 and finally 49. And we only need to search for 7 times. So most of the time, binary search is faster than linear search.
