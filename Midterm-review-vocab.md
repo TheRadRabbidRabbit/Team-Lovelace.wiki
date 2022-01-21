@@ -31,7 +31,7 @@
 * MVC: 
 * Code Sequence: 
 * Procedures/Functions: A procedure is code that is called to perform tasks, while a function is code that is used to perform tasks that return one or more values.
-* Procedural Abstraction: 
+* Procedural Abstraction: Where you write code which is generalized by variable parameters
 * OOP: 
 * Class: 
 * Attribute: 
