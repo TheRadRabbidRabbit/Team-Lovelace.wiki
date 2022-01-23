@@ -17,8 +17,8 @@
 1. Protocol: a set of common rules for formatting and processing data that ensures different devices can communicate with each other
 1. TCP/IP: Every device which connects to the network has an IP address for sending and receiving data
 1. HTTP:  An application protocol for distributed, collaborative, hypermedia information systems. (HTTP stands for Hypertext Transfer Protocol)
-1. GET: Run the program.
-1. POST: 
+1. GET: Requests webpage data via URL
+1. POST: Sends data to server
 
 * Library, Dependencies, Import
 1. Library: a collection of functions that you can use in your own program, for example, if you want to use random numbers in your list. You can type _ran(list)_ which saved much time. 
@@ -38,7 +38,7 @@
 1. Procedures is a named group of programming instructions or codes, that may have parameters and return values. It is used to solve problems.
 2. Procedural Abstraction is one common type of abstraction that provides a name for the process and/or explains its function. For example, if a process is used to calculate the average grade and contains programming instructions. The procedural abstraction is to give this process a name like AverageGrade, so that even non-programmers understand what it does without knowing how it does it.
 
-*** OOP, Class, Attribute, Method, Object**
+**OOP, Class, Attribute, Method, Object**
 
 
 * [CRUD](https://github.com/TheRadRabbidRabbit/Team-Lovelace#:~:text=Commit%20time-,crud,-Update%20search%20formatting)
