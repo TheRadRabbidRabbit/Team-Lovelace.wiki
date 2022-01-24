@@ -11,6 +11,7 @@
 * [Metadata](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/3aeaa8f40149f3e8fba9a31b7aae1ccee58c16ee/templates/about_us/allie.html#L67): data about data (time downloaded, alt text, creator, etc.) Can be viewed for local files by right-clicking and selecting 'Properties'
 * Computer Network: a computer system where devices are connected by protocols
 * Parallel/Distributed computing: dividing large tasks into smaller ones that can be done at the same time. Distributed computing involves several devices.
+> Parallel computing allows one computer device to divide one large program into several smaller programs so that the computer device can spend less time running the program by running several smaller programs at the same time. For example, If there are three programs, one needs to spend 20 minutes to run, one needs to spend 30 minutes, and the last one needs to spend 50 minutes. Parallel computing allows the device to run them at the same time. So we only need to spend 50 minutes to run the whole program. But if we don't use parallel computing and choose to run each program individually, we will need to spend 20+30+50=100 minutes to run the whole program.
 
 ***
 
