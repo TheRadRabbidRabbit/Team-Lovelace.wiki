@@ -39,7 +39,11 @@
 2. Procedural Abstraction is one common type of abstraction that provides a name for the process and/or explains its function. For example, if a process is used to calculate the average grade and contains programming instructions. The procedural abstraction is to give this process a name like AverageGrade, so that even non-programmers understand what it does without knowing how it does it.
 
 **OOP, Class, Attribute, Method, Object**
-
+1. OOP:
+2. Class:
+3. Attribute:
+4. Method:
+5. Object
 
 * [CRUD](https://github.com/TheRadRabbidRabbit/Team-Lovelace#:~:text=Commit%20time-,crud,-Update%20search%20formatting)
 1. CRUD: full name-"Create, Read, Update, Delete". For example, I **create **a list with numbers, and **read **the numbers of the list, and I can **update**(add) a new number into the list, and also I can **delete** the number of the list.
