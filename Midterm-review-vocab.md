@@ -7,6 +7,7 @@
 * Data Abstraction: summarizing or simplifying data so that it is easier for humans to understand
 * Lossless: compression that can be undone to produce an exact copy of the original. Generally not storage or processor-efficient
 * Lossy Compression: compression that loses some data but saves space, visual data is functionally the same
+> **Lossless compression** can store all the original data but **lossy compression** will lose some of the original data. They both can decrease the size of the file and **lossy compression** can decrease more size of the file than **lossless** but will lose some of the original data. For example, if we have 111100000110, we can decrease the length to be like 41502110(because we have four continuous 1 so we can write like 41 and five continuous 0 can be written like 50). That is an example of **lossless compression** and it doesn't lose any original data.
 * [Metadata](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/3aeaa8f40149f3e8fba9a31b7aae1ccee58c16ee/templates/about_us/allie.html#L67): data about data (time downloaded, alt text, creator, etc.) Can be viewed for local files by right-clicking and selecting 'Properties'
 * Computer Network: a computer system where devices are connected by protocols
 * Parallel/Distributed computing: dividing large tasks into smaller ones that can be done at the same time. Distributed computing involves several devices.
