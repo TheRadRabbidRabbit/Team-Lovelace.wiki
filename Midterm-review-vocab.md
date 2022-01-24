@@ -1,5 +1,5 @@
 * Binary: base-2 number system with 1s and 0s, used to represent information. Base 'language' of computers
-* Hexadecimal: used to represent images, videos. Can convert back and forth with binary and ASCII
+* Hexadecimal: used to represent images, videos (RGB). Can convert back and forth with binary and ASCII
 * Bit: one digit in binary, a 1 or 0
 * Nibble: 4 bits
 * Byte: a collection of 8 bits
@@ -36,7 +36,7 @@
 
 * Code Sequence, Procedures/Functions, Procedural Abstraction
 1. Procedures is a named group of programming instructions or codes, that may have parameters and return values. It is used to solve problems.
-2. Procedural Abstraction is one common type of abstraction that provides a name for the process and/or explains its function. For example, if a process is used to calculate the average grade and contains programming instructions. The procedural abstraction is to give this process a name like AverageGrade, so that even non-programmers understand what it does without knowing how it does it.
+2. [Procedural Abstraction](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/3aeaa8f40149f3e8fba9a31b7aae1ccee58c16ee/templates/about_us/allie.html#L49) is one common type of abstraction that provides a name for the process and/or explains its function. For example, if a process is used to calculate the average grade and contains programming instructions. The procedural abstraction is to give this process a name like AverageGrade, so that even non-programmers understand what it does without knowing how it does it.
 
 **OOP, Class, Attribute, Method, Object**
 1. OOP:
