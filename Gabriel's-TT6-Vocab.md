@@ -80,7 +80,7 @@ Metadata is the data defining the characteristics of other data. It is typically
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVBNObLyhvDwdzdyDmgAVaJtFzmNqd5azmtZn-FrYXD_QstzFxQ79l0IB_GiUGCkUvOPw:https://www.imaginarycloud.com/blog/content/images/2021/07/OOP_4p.png&amp;usqp=CAU" alt="The do&#39;s and don&#39;ts of OOP"/>
 
 ## CRUD
-* CRUD are the four basic types of functionality when building APIs or utilizing persistent storage. They stand for Create, Read, Update, and Delete. Create allows the user to add new entries; read is retrieve or view existing entries; update is editing entries; deleting allows for the removal of existing entries. One common example of CRUD utilization is in Representational State Transfer APIs, or REST API. With REST APIs, CRUD is mapped to the HTTP methods, Post, Get, Put, and Delete respectively.
+* CRUD are the four basic types of functionality when building APIs or utilizing persistent storage. They stand for Create, Read, Update, and Delete. Create allows the user to add new entries; read is retrieve or view existing entries; update is editing entries; deleting allows for the removal of existing entries. 
 ## Sort, Search-Linear/Binary
 * Sorting is the process of ordering data in an increasing or decreasing method. They can be done on strings, numbers, records, and files.
 * Linear search is the simplest method of searching for an element in a data set, and does so by examining an element until a match is found, starting at the beginning of the data set and moving to the end. The program terminates once the linear search finds its target.
