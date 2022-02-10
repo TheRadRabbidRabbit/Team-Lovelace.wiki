@@ -33,6 +33,7 @@ Metadata is the data defining the characteristics of other data. It is typically
 * Protocols are organized into layers: The first being the application layer, the transport layer, the network layer, and the link layer.
 * TCP (transmission control protocol) is used with IP to ensure reliable transport of packets. It solves many problems with packets such as corrupted, out of order, and duplicate packets. It contains IP data, the source port, and other important metadata. 
 * IP or internet protocol address gives every device on the internet and identifiable and trackable address that is unique to each individual network. 
+* GET and POST are two HTTP methods. GET requests data from a specified source, and POST submits data to be processed through a specified source.
 * A web browser uses two protocols, a domain name system protocol and a hypertext transfer protocol, or HTTP
 <img src="https://docs.intersystems.com/latest/csp/docbook/images/gcsp_3tier.png" alt="HTTP Requests in CSP | Using Caché Server Pages (CSP) | Caché &amp;amp; Ensemble  2018.1.4 &amp;amp; 2018.1.5"/>
 
