@@ -90,11 +90,13 @@ The purpose of the program, the hangman game, is to practice our coding skills w
 
 3b.  i. The first program code segment must show how data have been stored in the list.
 
-![](https://drive.google.com/file/d/1vM9RmcgBfMCYc2VVO35kGaxO_mPmvd2j/view)
+![](https://drive.google.com/file/d/1vM9RmcgBfMCYc2VVO35kGaxO_mPmvd2j/preview)
 
      ii. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing 
          multiple elements in the list, as part of fulfilling the program’s purpose.
+```
 word = random.choice(word_list)
+```
 
      iii. Identifies the name of the list being used in this response
 The name of the list being used in this response is "word_list"
@@ -107,6 +109,7 @@ It represents the dictionary of the word that the game is being used. Every time
 The list helped us to manage the hundreds of words that were being used. Without the list, the code will be more complex because we need to type the whole word list into our code. 
 
 3c. 
+```
 def hangman():
   word = random.choice(word_list)
   c_l = []
@@ -160,6 +163,7 @@ if start == "1":
   hangman()
 if start != "1":
   print("Bye!")
+```
 
    iii. Describes in general what the identified procedure does and how it contributes to the overall functionality of the program
 The identified procedure includes almost all the work we had done in this program. It used the word_list we made and formed the main function the program did. Like the code that decides the player win or loses. Like the hint appear when you had five wrong answers and three less correct answers.
