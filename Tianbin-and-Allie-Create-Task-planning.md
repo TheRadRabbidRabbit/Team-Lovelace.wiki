@@ -80,3 +80,6 @@ The procedure constitutes the basic function of a hangman game by randomly choos
 
 4. The two calls in this case are different starting guesses when the word is “pandemic”. The first input is “a”. The program will check to see if it is a letter found in the word (which is it), so the program will add “a” to the empty list c_l as a correct guess, and display “_a______”. It will then prompt the user to enter another guess.
 The second input is “q”, which is not in the word. The program will check and see that it isn’t, so it will add “q” to the empty list w_l as a wrong guess and display “________”, then prompt the user to enter another guess.
+
+***
+### Tianbin's work
