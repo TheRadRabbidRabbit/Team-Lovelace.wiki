@@ -89,9 +89,9 @@ The second input is “q”, which is not in the word. The program will check an
 The purpose of the program, the hangman game, is to practice our coding skills with cs knowledge we had learned already. And also learned how to collaborate with others to do teamwork. The functionality of the program in the video is to produce two different results of the game. One is to produce the result of winning if you guess all the letters in the word correctly. And one is to produce the result of losing if you guess more than 7 wrong letters. The input of the program is what letters you guess and type it on the board. And the output of the program is the two results, win or lose, based on your input.
 
 3b.  i. The first program code segment must show how data have been stored in the list.
-```
+
 ![](https://drive.google.com/file/d/1vM9RmcgBfMCYc2VVO35kGaxO_mPmvd2j/view)
-```
+
      ii. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing 
          multiple elements in the list, as part of fulfilling the program’s purpose.
 word = random.choice(word_list)
