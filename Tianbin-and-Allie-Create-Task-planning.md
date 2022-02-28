@@ -83,3 +83,4 @@ The second input is “q”, which is not in the word. The program will check an
 
 ***
 ### Tianbin's work
+[One minute video for hangman game](https://drive.google.com/file/d/1s9p4CYy8hmPx3tnzFOQbCdaWFc8mVfQf/view)
