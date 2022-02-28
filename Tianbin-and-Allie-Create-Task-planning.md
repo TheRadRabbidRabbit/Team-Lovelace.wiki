@@ -85,11 +85,8 @@ The second input is “q”, which is not in the word. The program will check an
 ### Tianbin's work
 [One minute video for hangman game](https://drive.google.com/file/d/1s9p4CYy8hmPx3tnzFOQbCdaWFc8mVfQf/view)
 
-3a. i. Describes the overall purpose of the program
-
-    ii. Describes what functionality of the program is demonstrated in the video
-
-    iii. Describes the input and output of the program demonstrated in  the video
+3a. 
+The purpose of the program, the hangman game, is to practice our coding skills with cs knowledge we had learned already. And also learned how to collaborate with others to do teamwork. The functionality of the program in the video is to produce two different results of the game. One is to produce the result of winning if you guess all the letters in the word correctly. And one is to produce the result of losing if you guess more than 7 wrong letters. The input of the program is what letters you guess and type it on the board. And the output of the program is the two results, win or lose, based on your input.
 
 3b.  i. The first program code segment must show how data have been stored in the list.
 
