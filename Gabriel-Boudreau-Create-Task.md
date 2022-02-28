@@ -49,6 +49,6 @@
 * iv: The code starts by randomly selecting a word from the list, stating that the game's outcome is not determined, and creating a new list with the displayed letters, the used letters, and a variable containing the amount of tries remaining. Afterwards a while loop is called upon using iteration through a user input and providing an output based on the correlation of the user input to the word selected. All guesses are stored in the new list "guessedletters" which is repetitively shown to the user as a reminder, as well as the display on the completion of the word so far through the variable "word_completion_display". This is repeated until the user is either out of tries, in which the end and lost boolean will be set to True and the game will give you a loss message, or the user will successfully guess all letters in the word and have the win and end boolean set to True triggering the winning message. 
  
 ### 3d  
-First call: Call to procedure in start function. This runs the actual game.  
-Second call: Call to display in order to display the word progress on the screen. Tests to see if the guessed letter is in the word in order to display it on the screen to the user.    
+First call: Call to procedure in start function. You can guess the first letter of the game. If you get it incorrect, then the letter is added to the list of used letters, and you can guess again. 
+Second call: Call to display in order to display the word progress on the screen. You can guess another letter, if you get it correct, then the letter is added to the list of guessed letters, and is added to the display. 
 ## [Link to 1 minute Overview](https://www.loom.com/share/678bd55023d645fea8c6d87c18f4585a)
