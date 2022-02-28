@@ -90,7 +90,7 @@ The purpose of the program, the hangman game, is to practice our coding skills w
 
 3b.  i. The first program code segment must show how data have been stored in the list.
 ```
-word_list = ["slippery","marriage","system","overeat","requirement","ballot","democratic","producer","victory","therapist","layer","action","blue","parade","inch","dough","curve","potato","tomato","request","dream","apparatus","outer","carrot","hangman","stick","wheel","car","galaxy","chest","best","number","space","cry","shock","lightning","veteran","man","woman","presidential","goat", "horse", "soccer", "football", "person", "people", "someone", "boot", "shoes", "diet", "stop", "name", "mute", "unmute", "piano", "guitar", "cat", "dog", "bread", "chocolate", "cake", "loyalty", "punish", "throne", "fight", "student", "garfield", "movie", "million", "blubber", "minion", "lamb", "goofy", "funny","science", "weather", "fridge", "punish", "creed", "virus", "pandemic", "medic", "assault", "helper", "sniper", "explosion", "attract", "exclusive", "search", "available"]
+![](https://drive.google.com/file/d/1vM9RmcgBfMCYc2VVO35kGaxO_mPmvd2j/view)
 ```
      ii. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing 
          multiple elements in the list, as part of fulfilling the program’s purpose.
