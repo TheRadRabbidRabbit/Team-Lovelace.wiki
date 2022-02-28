@@ -97,21 +97,27 @@ word_list = ["slippery","marriage","system","overeat","requirement","ballot","de
 "fridge", "punish", "creed", "virus", "pandemic", "medic", "assault", "helper", "sniper", "explosion", "attract", "exclusive", "search", "available"]
 ```
 
-     ii. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing 
-         multiple elements in the list, as part of fulfilling the program’s purpose.
+ii. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose.
+
 ```
 word = random.choice(word_list)
 ```
 
-     iii. Identifies the name of the list being used in this response
+iii. Identifies the name of the list being used in this response
+```
 The name of the list being used in this response is "word_list"
+```
 
-     iv. Describes what the data contained in the list represent in your program
+iv. Describes what the data contained in the list represent in your program
+```
 It represents the dictionary of the word that the game is being used. Every time the game start, it will pick one of the words in "word_list" and the player should guess the letters on chosen word correctly to win.
+```
+     
+v. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list 
 
-     v. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would 
-        be written differently, if you did not use the list 
+```
 The list helped us to manage the hundreds of words that were being used. Without the list, the code will be more complex because we need to type the whole word list into our code. 
+```
 
 3c. 
 ```
@@ -170,10 +176,14 @@ if start != "1":
   print("Bye!")
 ```
 
-   iii. Describes in general what the identified procedure does and how it contributes to the overall functionality of the program
+iii. Describes in general what the identified procedure does and how it contributes to the overall functionality of the program
+
+```
 The identified procedure includes almost all the work we had done in this program. It used the word_list we made and formed the main function the program did. Like the code that decides the player win or loses. Like the hint appear when you had five wrong answers and three less correct answers.
-   iv. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone 
-       else to recreate it.
+```
+   
+iv. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
+
 
 3d. i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different 
        segment of code in the algorithm to execute.
