@@ -90,3 +90,8 @@ The second input is “q”, which is not in the word. The program will check an
     ii. Describes what functionality of the program is demonstrated in the video
 
     iii. Describes the input and output of the program demonstrated in  the video
+
+3b.  i. The first program code segment must show how data have been stored in the list.
+
+     ii. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing 
+         multiple elements in the list, as part of fulfilling the program’s purpose.
