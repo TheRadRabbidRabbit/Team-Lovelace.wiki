@@ -176,9 +176,9 @@ iv. Explains in detailed steps how the algorithm implemented in the identified p
 
 
 3d.
-First call:
-The word is "dog", the input is "a", the letter "a" is not in the word "dog", it will add to the blank list "w_l". "_" remain the same, and you should type another guess.
-Second call:
-The input is "d", the letter "d" is in the word "dog", it will add to the blank list "c_l", the letter "a" will replace "_" in the board. And you should keep guessing.
+1. First call:
+> The word is "dog", the input is "a", the letter "a" is not in the word "dog", it will add to the blank list "w_l". "_" remain the same, and you should type another guess.
+2. Second call:
+> The input is "d", the letter "d" is in the word "dog", it will add to the blank list "c_l", the letter "a" will replace "_" in the board. And you should keep guessing.
 
 
