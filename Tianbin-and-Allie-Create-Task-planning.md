@@ -175,18 +175,10 @@ iv. Explains in detailed steps how the algorithm implemented in the identified p
 * First It gives a produce name "hangman", then it picks a random word in "word_list", and makes two blank lists for correct letters you guess"c_l" and wrong letters you guess"w_l". Each time the letters you guess will send into the lists. And if you guess five more wrong letters and three less correct letters, it will give you a hint about a random letter in the word. Each time you guess the correct letters it will replace "_" with "correct letter". And each time you guess the wrong letters it will remain "_". If you guess more than seven wrong letters then you lose.
 
 
-3d. i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
-       First call:
+3d.
+First call:
+The word is "dog", the input is "a", the letter "a" is not in the word "dog", it will add to the blank list "w_l". "_" remain the same, and you should type another guess.
+Second call:
+The input is "d", the letter "d" is in the word "dog", it will add to the blank list "c_l", the letter "a" will replace "_" in the board. And you should keep guessing.
 
-       Second call:
-
-    ii. Describes what condition(s) is being tested by each call to the procedure 
-        Condition(s) tested by the first call:
-
-        Condition(s) tested by the second call:
-
-    iii. Identifies the result of each call
-         Result of the first call:
-
-         Result of the second call:
 
